@@ -213,8 +213,7 @@ yours is elsewhere, and `BASE_URL` if the site is not on `http://localhost:3000`
 
 - Replace the demo admin password (or delete `data/cafe.db` and start with your own
   `ADMIN_USER` / `ADMIN_PASSWORD`).
-- Add the shop's real phone number, Instagram and opening hours where they appear (footer,
-  contact page, home page).
+- Replace the demo phone number with the shop's real one, and add its Instagram where it fits.
 - Swap the photography in `public/img` for pictures of the actual room when you have them.
 - Put the app behind HTTPS so the session cookie is sent as `secure`.
 
