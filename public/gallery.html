@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Fresh Coffee, Smouha</title>
+  <meta name="description" content="Photos of the room, the bar and the coffee at Fresh Coffee in Smouha, Alexandria.">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="img/mark.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand__name">Fresh Coffee</span>
+          <span class="brand__sub">Smouha · Alexandria</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--small header__reserve" href="reservations.html">Book a table</a>
+        <button class="cart-btn" data-cart-open aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z" stroke-linejoin="round"/>
+            <path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-btn__count" data-cart-count hidden>0</span>
+        </button>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Gallery</span>
+        <h1>The room.</h1>
+        <p class="lede">Morning light, the bar at a busy hour, and the food that comes off it. Tap any photo to see it full size.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="gallery-grid" data-reveal>
+          <button type="button" data-lightbox="gallery-01.webp" aria-label="Open photo: Espresso pouring into a cup"><img src="img/gallery-01.webp" alt="Espresso pouring into a cup" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-02.webp" aria-label="Open photo: Basque cheesecake"><img src="img/gallery-02.webp" alt="Basque cheesecake" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-03.webp" aria-label="Open photo: Strawberry cheesecake"><img src="img/gallery-03.webp" alt="Strawberry cheesecake" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-04.webp" aria-label="Open photo: Pulling a shot"><img src="img/gallery-04.webp" alt="Pulling a shot" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-05.webp" aria-label="Open photo: Iced coffee"><img src="img/gallery-05.webp" alt="Iced coffee" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-06.webp" aria-label="Open photo: Croissants out of the oven"><img src="img/gallery-06.webp" alt="Croissants out of the oven" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-07.webp" aria-label="Open photo: Roasted beans"><img src="img/gallery-07.webp" alt="Roasted beans" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-08.webp" aria-label="Open photo: A table by the window"><img src="img/gallery-08.webp" alt="A table by the window" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-09.webp" aria-label="Open photo: Iced latte"><img src="img/gallery-09.webp" alt="Iced latte" loading="lazy"></button>
+          <button type="button" data-lightbox="gallery-10.webp" aria-label="Open photo: Tiramisu"><img src="img/gallery-10.webp" alt="Tiramisu" loading="lazy"></button>
+          <button type="button" data-lightbox="about-interior.webp" aria-label="Open photo: The main room"><img src="img/about-interior.webp" alt="The main room" loading="lazy"></button>
+          <button type="button" data-lightbox="about-counter.webp" aria-label="Open photo: The counter"><img src="img/about-counter.webp" alt="The counter" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" data-lightbox-view aria-hidden="true">
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close">✕</button>
+      <button class="lightbox__prev" type="button" data-lightbox-prev aria-label="Previous photo">‹</button>
+      <img alt="" data-lightbox-image>
+      <button class="lightbox__next" type="button" data-lightbox-next aria-label="Next photo">›</button>
+    </div>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="form-card" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+          <div>
+            <h2 style="font-size:1.7rem">Better in person.</h2>
+            <p class="lede" style="margin-top:8px;font-size:.95rem">Smouha, Alexandria. Every day, 8:00 to midnight.</p>
+          </div>
+          <a class="btn btn--solid" href="reservations.html">Book a table</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <span class="footer__word">Fresh Coffee</span>
+        <p>An espresso bar in Smouha, Alexandria. Beans roasted weekly, pastries baked daily, and a seat for anyone who needs one.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Smouha, Alexandria<br>Egypt</p>
+        <p style="margin-top:10px">Every day<br>8:00 – 00:00</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <p>Pickup and dine-in orders are open all day.</p>
+        <p style="margin-top:14px"><a class="btn btn--ghost btn--small" href="menu.html" style="border-color:rgba(247,241,230,.35);color:#f7f1e6">Start an order</a></p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Fresh Coffee · Smouha, Alexandria</span>
+      <span>Site by <a href="https://github.com/mahmoudnegm-dev" rel="noopener">Mahmoud Negm</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+
+</body>
+</html>

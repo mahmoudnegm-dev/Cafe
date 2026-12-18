@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — Fresh Coffee, Smouha</title>
+  <meta name="description" content="The full Fresh Coffee menu: espresso bar, brew bar, bakery, desserts and beans to take home. Order for pickup or dine-in.">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="img/mark.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand__name">Fresh Coffee</span>
+          <span class="brand__sub">Smouha · Alexandria</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--small header__reserve" href="reservations.html">Book a table</a>
+        <button class="cart-btn" data-cart-open aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z" stroke-linejoin="round"/>
+            <path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-btn__count" data-cart-count hidden>0</span>
+        </button>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">The menu</span>
+        <h1>What we pour.</h1>
+        <p class="lede">
+          Coffee first, then the things you eat with it. Prices are in Egyptian pounds and include
+          service. Ask the bar what is on the filter today — it changes when a better lot lands.
+        </p>
+      </div>
+    </section>
+
+    <nav class="cat-nav" data-cat-nav aria-label="Menu sections"></nav>
+
+    <div class="wrap" data-menu>
+      <p class="cart-empty">Loading the menu…</p>
+    </div>
+
+    <div class="wrap">
+      <p class="menu-note">
+        Everything is made to order, so give us a few minutes at busy times. Allergies or a
+        substitution? Add a note to your order and we will read it before we start.
+      </p>
+    </div>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="form-card" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+          <div>
+            <h2 style="font-size:1.7rem">Staying for a while?</h2>
+            <p class="lede" style="margin-top:8px;font-size:.95rem">Book a table and we will keep it for you. Walk-ins always welcome.</p>
+          </div>
+          <a class="btn btn--solid" href="reservations.html">Book a table</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <span class="footer__word">Fresh Coffee</span>
+        <p>An espresso bar in Smouha, Alexandria. Beans roasted weekly, pastries baked daily, and a seat for anyone who needs one.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Smouha, Alexandria<br>Egypt</p>
+        <p style="margin-top:10px">Every day<br>8:00 – 00:00</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <p>Pickup and dine-in orders are open all day.</p>
+        <p style="margin-top:14px"><a class="btn btn--ghost btn--small" href="menu.html" style="border-color:rgba(247,241,230,.35);color:#f7f1e6">Start an order</a></p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Fresh Coffee · Smouha, Alexandria</span>
+      <span>Site by <a href="https://github.com/mahmoudnegm-dev" rel="noopener">Mahmoud Negm</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/menu.js" defer></script>
+
+</body>
+</html>

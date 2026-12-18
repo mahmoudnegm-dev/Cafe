@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Fresh Coffee</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="login" data-login-view>
+    <div class="login__card">
+      <div class="login__brand">
+        <img src="img/mark.svg" alt="" width="34" height="34">
+        <span>Fresh Coffee<small>Admin</small></span>
+      </div>
+      <h1>Sign in</h1>
+      <p class="hint">Staff only. Orders, bookings and the menu live behind this door.</p>
+      <form data-login-form novalidate>
+        <div class="field">
+          <label for="admin-user">Username</label>
+          <input id="admin-user" name="username" type="text" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="admin-pass">Password</label>
+          <input id="admin-pass" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <p class="form-status" data-login-status role="status"></p>
+        <button class="btn btn--solid btn--block" type="submit">Sign in</button>
+      </form>
+      <p class="hint" style="margin:16px 0 0"><a href="index.html">← Back to the site</a></p>
+    </div>
+  </div>
+
+  <div class="app" data-app-view hidden>
+    <aside class="side">
+      <div class="side__brand">
+        <img src="img/mark.svg" alt="" width="30" height="30">
+        <span>Fresh Coffee<small>Admin</small></span>
+      </div>
+      <nav class="side__nav" data-nav>
+        <button type="button" data-view="overview" class="is-active">Overview</button>
+        <button type="button" data-view="orders">Orders <span class="dot" data-badge-orders hidden>0</span></button>
+        <button type="button" data-view="reservations">Reservations <span class="dot" data-badge-res hidden>0</span></button>
+        <button type="button" data-view="menu">Menu</button>
+        <button type="button" data-view="messages">Messages <span class="dot" data-badge-msg hidden>0</span></button>
+      </nav>
+      <div class="side__foot">
+        <a href="index.html" target="_blank" rel="noopener">View the site ↗</a>
+        <button type="button" data-logout>Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="main__top">
+        <h1 data-view-title>Overview</h1>
+        <span class="who">Signed in as <strong data-admin-name>—</strong></span>
+      </div>
+      <div data-panels></div>
+    </main>
+  </div>
+
+  <div class="modal" data-item-modal>
+    <div class="modal__card">
+      <div class="modal__head">
+        <h2 data-modal-title>New menu item</h2>
+        <button class="modal__close" type="button" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <form data-item-form novalidate>
+        <div class="field">
+          <label for="item-name">Name</label>
+          <input id="item-name" name="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="item-desc">Description</label>
+          <textarea id="item-desc" name="description"></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="item-price">Price (EGP)</label>
+            <input id="item-price" name="price" type="number" min="0" step="1" required>
+          </div>
+          <div class="field">
+            <label for="item-category">Section</label>
+            <select id="item-category" name="categoryId" required></select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="item-image">Image file (optional)</label>
+          <input id="item-image" name="image" type="text" placeholder="menu-espresso.webp">
+          <p class="hint" style="font-size:.78rem;color:var(--ink-3)">Name of a file inside public/img.</p>
+        </div>
+        <label class="check"><input type="checkbox" name="available" checked> Available today</label>
+        <label class="check"><input type="checkbox" name="signature"> Show on the home page</label>
+        <p class="form-status" data-item-status role="status"></p>
+        <div style="display:flex;gap:10px;justify-content:flex-end">
+          <button class="btn btn--ghost" type="button" data-modal-close>Cancel</button>
+          <button class="btn btn--solid" type="submit">Save item</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

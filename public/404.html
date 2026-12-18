@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Fresh Coffee</title>
+  <meta name="description" content="That page does not exist.">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="img/mark.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand__name">Fresh Coffee</span>
+          <span class="brand__sub">Smouha · Alexandria</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--small header__reserve" href="reservations.html">Book a table</a>
+        <button class="cart-btn" data-cart-open aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z" stroke-linejoin="round"/>
+            <path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-btn__count" data-cart-count hidden>0</span>
+        </button>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">404</span>
+        <h1>That page went cold.</h1>
+        <p class="lede">The page you asked for is not here. The menu, however, is.</p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="index.html">Back home</a>
+          <a class="btn btn--ghost" href="menu.html">See the menu</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <span class="footer__word">Fresh Coffee</span>
+        <p>An espresso bar in Smouha, Alexandria. Beans roasted weekly, pastries baked daily, and a seat for anyone who needs one.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Smouha, Alexandria<br>Egypt</p>
+        <p style="margin-top:10px">Every day<br>8:00 – 00:00</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <p>Pickup and dine-in orders are open all day.</p>
+        <p style="margin-top:14px"><a class="btn btn--ghost btn--small" href="menu.html" style="border-color:rgba(247,241,230,.35);color:#f7f1e6">Start an order</a></p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Fresh Coffee · Smouha, Alexandria</span>
+      <span>Site by <a href="https://github.com/mahmoudnegm-dev" rel="noopener">Mahmoud Negm</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+
+</body>
+</html>

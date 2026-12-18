@@ -1,0 +1,36 @@
+{
+  "name": "fresh-coffee-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fresh Coffee - a full-stack cafe website with online ordering, table reservations and an admin dashboard.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test test/api.test.js",
+    "shots": "node scripts/screenshots.mjs",
+    "ui-check": "node scripts/ui-check.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "cafe",
+    "express",
+    "sqlite",
+    "restaurant",
+    "fullstack"
+  ],
+  "author": "Mahmoud Negm",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}

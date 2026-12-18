@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservations — Fresh Coffee, Smouha</title>
+  <meta name="description" content="Book a table at Fresh Coffee in Smouha, Alexandria. Bookings are confirmed by phone the same day.">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="img/mark.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand__name">Fresh Coffee</span>
+          <span class="brand__sub">Smouha · Alexandria</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html" aria-current="page">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--small header__reserve" href="reservations.html">Book a table</a>
+        <button class="cart-btn" data-cart-open aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z" stroke-linejoin="round"/>
+            <path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-btn__count" data-cart-count hidden>0</span>
+        </button>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Reservations</span>
+        <h1>Book a table.</h1>
+        <p class="lede">
+          Tell us when you are coming and how many of you there are. We confirm every booking by
+          phone the same day. Tables are held for fifteen minutes past the booking time.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split" style="align-items:start">
+        <div class="form-card" data-reveal>
+          <form class="form" data-reserve-form novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="res-name">Name</label>
+                <input id="res-name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="res-phone">Phone</label>
+                <input id="res-phone" name="phone" type="tel" autocomplete="tel" required placeholder="01xxxxxxxxx">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="res-date">Date</label>
+                <input id="res-date" name="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="res-time">Time</label>
+                <select id="res-time" name="time" required>
+                  <option value="">Choose a time</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="res-party">How many guests?</label>
+              <select id="res-party" name="partySize" required>
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+                <option value="9">9 guests</option>
+                <option value="10">10 guests</option>
+                <option value="11">11 guests</option>
+                <option value="12">12 guests</option>
+              </select>
+              <p class="field-hint">Larger group? <a href="contact.html">Message us</a> and we will arrange the back room.</p>
+            </div>
+            <div class="field">
+              <label for="res-note">Anything we should know?</label>
+              <textarea id="res-note" name="note" placeholder="Birthday, pram, quiet corner, allergies…"></textarea>
+            </div>
+            <p class="form__status" data-form-status role="status"></p>
+            <button class="btn btn--solid btn--block" type="submit">Request this table</button>
+            <p class="field-hint">No deposit, no card needed. We only use your number to confirm the booking.</p>
+          </form>
+        </div>
+
+        <div data-reveal>
+          <img src="img/reserve-room.webp" alt="A table set for two by the window" style="border-radius:18px;width:100%;object-fit:cover" loading="lazy">
+          <div class="pillars" style="margin-top:26px">
+            <div class="pillar">
+              <span class="pillar__no">01</span>
+              <div>
+                <h3>Held for fifteen minutes</h3>
+                <p>Running late? Call the bar and we will hold the table longer.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__no">02</span>
+              <div>
+                <h3>Confirmed by phone</h3>
+                <p>Every request gets a call or a message the same day to confirm the time.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__no">03</span>
+              <div>
+                <h3>Up to twelve guests</h3>
+                <p>For bigger tables, message us and we will set up the back room.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <span class="footer__word">Fresh Coffee</span>
+        <p>An espresso bar in Smouha, Alexandria. Beans roasted weekly, pastries baked daily, and a seat for anyone who needs one.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Smouha, Alexandria<br>Egypt</p>
+        <p style="margin-top:10px">Every day<br>8:00 – 00:00</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <p>Pickup and dine-in orders are open all day.</p>
+        <p style="margin-top:14px"><a class="btn btn--ghost btn--small" href="menu.html" style="border-color:rgba(247,241,230,.35);color:#f7f1e6">Start an order</a></p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Fresh Coffee · Smouha, Alexandria</span>
+      <span>Site by <a href="https://github.com/mahmoudnegm-dev" rel="noopener">Mahmoud Negm</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/reservations.js" defer></script>
+
+</body>
+</html>

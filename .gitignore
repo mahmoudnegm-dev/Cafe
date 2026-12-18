@@ -1,0 +1,7 @@
+node_modules/
+data/*.db
+data/*.db-*
+data/.jwt-secret
+.env
+.DS_Store
+npm-debug.log*

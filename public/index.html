@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresh Coffee — Specialty coffee in Smouha, Alexandria</title>
+  <meta name="description" content="A neighbourhood espresso bar in Smouha, Alexandria. Single origin beans roasted in small batches, pastries baked every morning, and a table that is always ready.">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="img/mark.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand__name">Fresh Coffee</span>
+          <span class="brand__sub">Smouha · Alexandria</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--small header__reserve" href="reservations.html">Book a table</a>
+        <button class="cart-btn" data-cart-open aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z" stroke-linejoin="round"/>
+            <path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-btn__count" data-cart-count hidden>0</span>
+        </button>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Specialty coffee · Smouha</span>
+        <h1>Fresh coffee,<br><em>every morning.</em></h1>
+        <p class="hero__lede lede">
+          A neighbourhood espresso bar on the Smouha side of Alexandria. We pull doubles on a house
+          blend we actually drink, bake the croissants before we open, and keep the back tables free
+          for whoever needs to sit for three hours.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="menu.html">Order for pickup</a>
+          <a class="btn btn--ghost" href="reservations.html">Book a table</a>
+        </div>
+        <div class="hero__meta">
+          <div><strong>Open daily</strong>8:00 – 00:00</div>
+          <div><strong>Find us</strong>Smouha, Alexandria</div>
+          <div><strong>Orders</strong>Pickup &amp; dine-in</div>
+        </div>
+      </div>
+      <figure class="hero__figure">
+        <img src="img/hero-cafe.webp" alt="The back room at Fresh Coffee, with warm light and wooden tables" width="1400" height="1750" fetchpriority="high">
+        <figcaption class="hero__badge">
+          <span>On the bar<strong>Ethiopia Guji · V60</strong></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>Single origin, roasted weekly</span>
+        <span>Baked in house at seven</span>
+        <span>Open daily 8:00 – 00:00</span>
+        <span>Smouha, Alexandria</span>
+        <span>Pickup &amp; dine-in</span>
+        <span>Single origin, roasted weekly</span>
+        <span>Baked in house at seven</span>
+        <span>Open daily 8:00 – 00:00</span>
+        <span>Smouha, Alexandria</span>
+        <span>Pickup &amp; dine-in</span>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">From the bar</span>
+            <h2>Three things we do well.</h2>
+          </div>
+          <div>
+            <p class="lede">The short list. Everything else, including what is on the brew bar today, is on the menu.</p>
+            <p style="margin-top:14px"><a class="text-link" href="menu.html">See the full menu →</a></p>
+          </div>
+        </div>
+        <div class="sig-grid" data-signature data-reveal>
+          <!-- filled from the menu API -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap split">
+        <div class="split__media split__media--stack" data-reveal>
+          <img src="img/about-interior.webp" alt="Wooden tables and plants inside the cafe" loading="lazy">
+          <img src="img/story-barista.webp" alt="A barista tamping a shot at the espresso machine" loading="lazy">
+        </div>
+        <div data-reveal>
+          <span class="eyebrow">How we brew</span>
+          <h2 style="margin-top:14px;font-size:clamp(1.9rem,3.6vw,2.9rem)">Small batches, weighed shots, no shortcuts.</h2>
+          <p class="lede" style="margin-top:18px">
+            Coffee is a short list of decisions made well. We keep the menu tight so the bar can
+            pay attention to it, and we change the filter coffee whenever a better lot lands.
+          </p>
+          <div class="pillars">
+            <div class="pillar">
+              <span class="pillar__no">01</span>
+              <div>
+                <h3>Sourced with a name attached</h3>
+                <p>Every lot has a farm and a washing station behind it. We print both on the bag and will happily talk your ear off about them.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__no">02</span>
+              <div>
+                <h3>Weighed, timed, tasted</h3>
+                <p>Eighteen grams in, thirty-six out, twenty-seven seconds. Then we taste it before the doors open, because numbers are not flavour.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__no">03</span>
+              <div>
+                <h3>Baked before we open</h3>
+                <p>Croissants laminated over three days and baked at seven. When the tray is empty, it is empty.</p>
+              </div>
+            </div>
+          </div>
+          <p style="margin-top:26px"><a class="text-link" href="about.html">More about the shop →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">The room</span>
+            <h2>Mornings, afternoons, late nights.</h2>
+          </div>
+          <a class="text-link" href="gallery.html">Open the gallery →</a>
+        </div>
+        <div class="strip" data-reveal>
+          <a href="gallery.html"><img src="img/gallery-04.webp" alt="Espresso machine pulling a shot" loading="lazy"></a>
+          <a href="gallery.html"><img src="img/gallery-01.webp" alt="Espresso pouring into a white cup" loading="lazy"></a>
+          <a href="gallery.html"><img src="img/gallery-06.webp" alt="Fresh croissants on a tray" loading="lazy"></a>
+          <a href="gallery.html"><img src="img/gallery-02.webp" alt="Basque cheesecake on a plate" loading="lazy"></a>
+          <a href="gallery.html"><img src="img/gallery-05.webp" alt="Iced coffee on a wooden table" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">Visit</span>
+            <h2>Come sit with us.</h2>
+          </div>
+          <div class="hero__cta" style="margin:0">
+            <a class="btn btn--solid" href="reservations.html">Book a table</a>
+            <a class="btn btn--ghost" href="menu.html">Order ahead</a>
+          </div>
+        </div>
+        <div class="visit">
+          <div data-reveal>
+            <div class="hours"><span>Every day</span><span>8:00 – 00:00</span></div>
+            <div class="hours"><span>Kitchen</span><span>8:00 – 23:00</span></div>
+            <div class="hours"><span>Last brew</span><span>23:30</span></div>
+            <div class="hours"><span>Address</span><span>Smouha, Alexandria</span></div>
+            <p class="lede" style="margin-top:22px;font-size:.95rem">
+              Walk-ins are always welcome. For six or more, a booking saves you the wait.
+              Orders placed here are for pickup at the bar or dine-in at your table.
+            </p>
+          </div>
+          <figure class="map" data-reveal>
+            <img src="img/map-smouha.webp" alt="Map of the Smouha area in Alexandria" loading="lazy" width="900" height="900">
+            <figcaption>
+              <span>Smouha, Alexandria</span>
+              <a href="https://www.openstreetmap.org/?mlat=31.2100&amp;mlon=29.9550#map=15/31.2100/29.9550" target="_blank" rel="noopener">© OpenStreetMap</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <span class="footer__word">Fresh Coffee</span>
+        <p>An espresso bar in Smouha, Alexandria. Beans roasted weekly, pastries baked daily, and a seat for anyone who needs one.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Smouha, Alexandria<br>Egypt</p>
+        <p style="margin-top:10px">Every day<br>8:00 – 00:00</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <p>Pickup and dine-in orders are open all day.</p>
+        <p style="margin-top:14px"><a class="btn btn--ghost btn--small" href="menu.html" style="border-color:rgba(247,241,230,.35);color:#f7f1e6">Start an order</a></p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Fresh Coffee · Smouha, Alexandria</span>
+      <span>Site by <a href="https://github.com/mahmoudnegm-dev" rel="noopener">Mahmoud Negm</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>
