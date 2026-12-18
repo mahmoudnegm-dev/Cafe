@@ -50,11 +50,11 @@
       ...options,
       body: options.body ? JSON.stringify(options.body) : undefined
     });
-    if (response.status === 401) {
+    const payload = await response.json().catch(() => ({}));
+    if (response.status === 401 && !options.keepStatus) {
       showLogin();
       throw new Error('Session expired. Sign in again.');
     }
-    const payload = await response.json().catch(() => ({}));
     if (!response.ok) throw new Error(payload.error || 'Request failed.');
     return payload;
   }
@@ -86,6 +86,7 @@
     try {
       const result = await api('/api/admin/login', {
         method: 'POST',
+        keepStatus: true,
         body: { username: data.get('username'), password: data.get('password') }
       });
       form.reset();
